@@ -1,0 +1,58 @@
+# ==================== 依赖 ====================
+node_modules/
+
+# ==================== 构建产物 ====================
+dist/
+dist-ssr/
+blog-ui/dist/
+*.tsbuildinfo
+
+# ==================== 环境变量（含密钥，勿提交） ====================
+.env
+.env.*
+!.env.example
+
+# ==================== 日志 ====================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ==================== 编辑器 / IDE ====================
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json.example
+.idea/
+*.swp
+*.swo
+*~
+
+# ==================== 系统文件 ====================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ==================== 本地临时 / 缓存 ====================
+*.local
+.cache/
+.temp/
+tmp/
+
+# ==================== 测试 / 覆盖率 ====================
+coverage/
+.nyc_output/
+
+# ==================== Vite ====================
+vite.config.ts.timestamp-*
+
+# ==================== 后端（Spring Boot，后续接入时可沿用） ====================
+target/
+*.jar
+*.war
+*.class
+.gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
